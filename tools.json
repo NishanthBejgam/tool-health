@@ -105,6 +105,16 @@
       ]
     },
     {
+      "id": "coindrop", "name": "CoinDrop", "mark": "coindrop.svg",
+      "url": "https://coindrop.yourcardjourney.store",
+      "what": "Flipkart SuperCoin board, reads every 15 min on the Bengaluru server while open",
+      "checks": [
+        {"type": "http", "label": "Site", "url": "https://coindrop.yourcardjourney.store"},
+        {"type": "http", "label": "Admin on the server", "url": "https://168-144-159-101.sslip.io/admin/"},
+        {"type": "json", "label": "Server + Flipkart login", "url": "https://coindrop.yourcardjourney.store/api/health", "field": "status", "oneOf": ["ok"]}
+      ]
+    },
+    {
       "id": "brands", "name": "Brands", "mark": "brands.svg",
       "url": "https://brands.yourcardjourney.store",
       "what": "Brand deal boards (Mokobara) from Flipkart, every 90 min",

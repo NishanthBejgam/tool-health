@@ -92,6 +92,13 @@
         <circle cx="16.4" cy="6.6" r="1.3" fill="currentColor"/>
         <path d="M8.6 14.4l4.2-4.2" stroke-width="1.6"/></g></svg>`,
     },
+    coindrop: {
+      tag: "SuperCoins back, read signed in.",
+      grad: "linear-gradient(140deg,#ffd84d 0%,#ffc21a 52%,#e0a100 100%)", glow: "rgba(224,161,0,.4)",
+      svg: `<svg ${S} stroke-width="1.8"><g class="an-tagg">
+        <circle cx="12" cy="12" r="8.5" fill="currentColor" fill-opacity=".22"/>
+        <path d="M12 7.5v7m-3-3 3 3.2 3-3.2M9 17h6"/></g></svg>`,
+    },
     brands: {
       tag: "Brand deals, every card.",
       grad: "linear-gradient(140deg,#f472b6 0%,#db2777 52%,#9d174d 100%)", glow: "rgba(219,39,119,.4)",
