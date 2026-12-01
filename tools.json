@@ -107,11 +107,9 @@
     {
       "id": "coindrop", "name": "CoinDrop", "mark": "coindrop.svg",
       "url": "https://coindrop.yourcardjourney.store",
-      "what": "Flipkart SuperCoin board, reads every 15 min on the Bengaluru server while open",
+      "what": "Flipkart SuperCoin board - reads paused (server deleted 2 Dec 2026), site only",
       "checks": [
-        {"type": "http", "label": "Site", "url": "https://coindrop.yourcardjourney.store"},
-        {"type": "http", "label": "Admin on the server", "url": "https://168-144-159-101.sslip.io/admin/"},
-        {"type": "json", "label": "Server + Flipkart login", "url": "https://coindrop.yourcardjourney.store/api/health", "field": "status", "oneOf": ["ok"]}
+        {"type": "http", "label": "Site", "url": "https://coindrop.yourcardjourney.store"}
       ]
     },
     {
