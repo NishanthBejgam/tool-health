@@ -59,6 +59,7 @@
         {"type": "http", "label": "Site", "url": "https://amazongold.yourcardjourney.store"},
         {"type": "worker", "label": "Session Worker", "url": "https://amazongold.yourcardjourney.workers.dev/"},
         {"type": "age", "label": "Prices freshness", "url": "https://amazongold.yourcardjourney.workers.dev/meta", "field": "builtAt", "ok": 960, "warn": 1560},
+        {"type": "json", "label": "Card offers", "url": "https://amazongold.yourcardjourney.workers.dev/meta", "field": "offers", "oneOf": ["ok"], "severity": "down"},
         {"type": "workflow", "label": "Sweep build", "repo": "YourCardJourney/amazongold", "file": "build.yml"}
       ]
     },
